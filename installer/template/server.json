@@ -1,0 +1,7 @@
+{
+  "id": "--HOSTNAME--",
+  "ver": "0.2.0",
+  "prefix": "localhost",
+  "ui": "none",
+  "log_level": "WARNING"
+}
